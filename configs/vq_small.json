@@ -1,0 +1,14 @@
+{
+  "in_channels": 1,
+  "channels": [
+    32,
+    64
+  ],
+  "num_res_blocks": 2,
+  "latent_channels": 4,
+  "num_embeddings": 128,
+  "commitment_weight": 0.25,
+  "codebook_decay": 0.99,
+  "distance_chunk_size": 4096,
+  "output_activation": "identity"
+}
